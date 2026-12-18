@@ -1,0 +1,1 @@
+import{t as e}from"./Edicao-B22jmeCG.js";var t=e;export{t as component};
